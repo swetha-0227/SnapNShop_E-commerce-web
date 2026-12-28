@@ -1,0 +1,78 @@
+.category-page {
+  padding: 2rem;
+}
+
+/* Horizontal layout */
+.brand-grid {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 1rem;
+  scroll-behavior: auto;
+  align-items: flex-start;
+}
+
+/* Scrollbar styling */
+.brand-grid::-webkit-scrollbar {
+  height: 8px;
+}
+
+.brand-grid::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 4px;
+}
+
+.brand-grid::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+}
+
+/* Product card */
+.brand-card {
+  min-width: 220px;
+  flex-shrink: 0;
+  text-align: center;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+/* Product image */
+.brand-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 10px;
+  background-color: #f8f8f8;
+}
+
+/* Product name */
+.brand-card h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* View Product button */
+.brand-card button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover effect */
+.brand-card button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* Click effect */
+.brand-card button:active {
+  transform: scale(0.98);
+}
+

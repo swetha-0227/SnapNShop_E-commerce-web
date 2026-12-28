@@ -1,0 +1,345 @@
+{
+  "categories": [
+    {
+      "id": "mobiles",
+      "label": "Mobiles"
+    },
+    {
+      "id": "laptops",
+      "label": "Laptops"
+    },
+    {
+      "id": "home-appliances",
+      "label": "Home Appliances"
+    },
+    {
+      "id": "fashion",
+      "label": "Fashion"
+    },
+    {
+      "id": "accessories",
+      "label": "Accessories"
+    }
+  ],
+  "products": {
+    "electronics": [
+      {
+        "id": "headphones",
+        "name": "Wireless Headphones",
+        "img": "https://via.placeholder.com/200x200?text=Headphones",
+        "price": 1999,
+        "offer": "Up to 35% off"
+      },
+      {
+        "id": "smartwatch",
+        "name": "Smart Watch",
+        "img": "https://via.placeholder.com/200x200?text=Smartwatch",
+        "price": 3899,
+        "offer": "Up to 15% off"
+      },
+      {
+        "id": "speaker",
+        "name": "Bluetooth Speaker",
+        "img": "https://via.placeholder.com/200x200?text=Speaker",
+        "price": 4699,
+        "offer": "Up to 25% off"
+      }
+    ],
+    "headphones": [
+      {
+        "id": 1,
+        "name": "Sony WH-1000XM4",
+        "price": 1999,
+        "img": "https://via.placeholder.com/200x200?text=Sony+Headphones",
+        "description": "Noise-cancelling wireless headphones with premium sound."
+      },
+      {
+        "id": 2,
+        "name": "Boat Rockerz 550",
+        "price": 2999,
+        "img": "https://via.placeholder.com/200x200?text=Boat+Headphones",
+        "description": "Over-ear wireless headphones with deep bass."
+      },
+      {
+        "id": 3,
+        "name": "SoundLink 4D pro",
+        "price": 4899,
+        "img": "https://via.placeholder.com/200x200?text=SoundLink",
+        "description": "Portable Bluetooth speaker with rich sound."
+      },
+      {
+        "id": 4,
+        "name": "Zebronics ZEB-BUZZ",
+        "price": 12999,
+        "img": "https://via.placeholder.com/200x200?text=Zebronics",
+        "description": "Wireless earbuds with long battery life."
+      },
+      {
+        "id": 5,
+        "name": "Altec Noise 4Z",
+        "price": 9999,
+        "img": "https://via.placeholder.com/200x200?text=Altec",
+        "description": "Noise-cancelling true wireless earbuds."
+      },
+      {
+        "id": 6,
+        "name": "OLT Pk2.0",
+        "price": 21999,
+        "img": "https://via.placeholder.com/200x200?text=OLT",
+        "description": "High-end wireless headphones."
+      },
+      {
+        "id": 7,
+        "name": "Noise KT45",
+        "price": 22999,
+        "img": "https://via.placeholder.com/200x200?text=Noise",
+        "description": "Wireless earbuds with active noise cancellation."
+      },
+      {
+        "id": 8,
+        "name": "Beatz studio Pro",
+        "price": 2999,
+        "img": "https://via.placeholder.com/200x200?text=Beatz",
+        "description": "Studio-quality wireless headphones."
+      }
+    ],
+    "smartwatch": [
+      {
+        "id": 9,
+        "name": "Apple Watch SE",
+        "price": 27999,
+        "img": "https://via.placeholder.com/200x200?text=Apple+Watch",
+        "description": "Essential smartwatch with health features."
+      },
+      {
+        "id": 10,
+        "name": "Samsung Galaxy Watch 5",
+        "price": 19999,
+        "img": "https://via.placeholder.com/200x200?text=Samsung+Watch",
+        "description": "Advanced smartwatch with fitness tracking."
+      },
+      {
+        "id": 11,
+        "name": "Fitbit Versa 3",
+        "price": 14999,
+        "img": "https://via.placeholder.com/200x200?text=Fitbit",
+        "description": "Health-focused smartwatch."
+      },
+      {
+        "id": 12,
+        "name": "Garmin Forerunner",
+        "price": 24999,
+        "img": "https://via.placeholder.com/200x200?text=Garmin",
+        "description": "GPS smartwatch for runners."
+      },
+      {
+        "id": 13,
+        "name": "OnePlus Watch",
+        "price": 12999,
+        "img": "https://via.placeholder.com/200x200?text=OnePlus+Watch",
+        "description": "Stylish smartwatch with fast charging."
+      }
+    ],
+    "speaker": [
+      {
+        "id": 14,
+        "name": "JBL GO 3",
+        "price": 2999,
+        "img": "https://via.placeholder.com/200x200?text=JBL+GO",
+        "description": "Portable waterproof Bluetooth speaker."
+      },
+      {
+        "id": 15,
+        "name": "Sony SRS-XB13",
+        "price": 3999,
+        "img": "https://via.placeholder.com/200x200?text=Sony+Speaker",
+        "description": "Compact speaker with extra bass."
+      },
+      {
+        "id": 16,
+        "name": "Bose SoundLink Color",
+        "price": 8999,
+        "img": "https://via.placeholder.com/200x200?text=Bose",
+        "description": "Premium portable speaker."
+      },
+      {
+        "id": 17,
+        "name": "Anker Soundcore",
+        "price": 4999,
+        "img": "https://via.placeholder.com/200x200?text=Anker",
+        "description": "Affordable Bluetooth speaker with great sound."
+      },
+      {
+        "id": 18,
+        "name": "Marshall Acton II",
+        "price": 19999,
+        "img": "https://via.placeholder.com/200x200?text=Marshall",
+        "description": "Iconic Bluetooth speaker."
+      }
+    ],
+    "mobiles": [
+      {
+        "id": 19,
+        "name": "Apple iPhone 14 Pro Max",
+        "price": 129999,
+        "img": "https://via.placeholder.com/200x200?text=iPhone+14",
+        "description": "Flagship iPhone with advanced camera and performance."
+      },
+      {
+        "id": 20,
+        "name": "Samsung Galaxy S24 Ultra",
+        "price": 119999,
+        "img": "https://via.placeholder.com/200x200?text=S24+Ultra",
+        "description": "Premium Android phone with S Pen."
+      },
+      {
+        "id": 21,
+        "name": "OnePlus 12",
+        "price": 69999,
+        "img": "https://via.placeholder.com/200x200?text=OnePlus+12",
+        "description": "Fast-charging flagship with smooth performance."
+      },
+      {
+        "id": 22,
+        "name": "Google Pixel 8 Pro",
+        "price": 89999,
+        "img": "https://via.placeholder.com/200x200?text=Pixel+8",
+        "description": "AI-powered camera phone."
+      },
+      {
+        "id": 23,
+        "name": "Xiaomi 14 Ultra",
+        "price": 79999,
+        "img": "https://via.placeholder.com/200x200?text=Xiaomi+14",
+        "description": "High-end Android with Leica camera."
+      }
+    ],
+    "laptops": [
+      {
+        "id": 24,
+        "name": "MacBook Pro 14-inch",
+        "price": 199999,
+        "img": "https://via.placeholder.com/200x200?text=MacBook+Pro",
+        "description": "Powerful laptop for professionals."
+      },
+      {
+        "id": 25,
+        "name": "Dell XPS 13",
+        "price": 129999,
+        "img": "https://via.placeholder.com/200x200?text=Dell+XPS",
+        "description": "Ultrabook with premium build."
+      },
+      {
+        "id": 26,
+        "name": "HP Spectre x360",
+        "price": 149999,
+        "img": "https://via.placeholder.com/200x200?text=HP+Spectre",
+        "description": "2-in-1 laptop with touchscreen."
+      },
+      {
+        "id": 27,
+        "name": "Lenovo ThinkPad X1 Carbon",
+        "price": 169999,
+        "img": "https://via.placeholder.com/200x200?text=ThinkPad",
+        "description": "Business laptop with durability."
+      },
+      {
+        "id": 28,
+        "name": "Asus ROG Zephyrus G15",
+        "price": 179999,
+        "img": "https://via.placeholder.com/200x200?text=Asus+ROG",
+        "description": "Gaming laptop with high performance."
+      }
+    ],
+    "home-appliances": [
+      {
+        "id": 29,
+        "name": "LG Washing Machine",
+        "price": 34999,
+        "img": "https://via.placeholder.com/200x200?text=LG+Washing",
+        "description": "Efficient front-load washing machine."
+      },
+      {
+        "id": 30,
+        "name": "Samsung Refrigerator",
+        "price": 45999,
+        "img": "https://via.placeholder.com/200x200?text=Samsung+Fridge",
+        "description": "Energy-efficient double-door fridge."
+      },
+      {
+        "id": 31,
+        "name": "Whirlpool Microwave",
+        "price": 12999,
+        "img": "https://via.placeholder.com/200x200?text=Whirlpool+Microwave",
+        "description": "Convection microwave oven."
+      },
+      {
+        "id": 32,
+        "name": "Bosch Dishwasher",
+        "price": 55999,
+        "img": "https://via.placeholder.com/200x200?text=Bosch+Dishwasher",
+        "description": "Quiet and efficient dishwasher."
+      }
+    ],
+    "fashion": [
+      {
+        "id": 33,
+        "name": "Nike Air Max",
+        "price": 8999,
+        "img": "https://via.placeholder.com/200x200?text=Nike+Shoes",
+        "description": "Comfortable running shoes."
+      },
+      {
+        "id": 34,
+        "name": "Levi's Jeans",
+        "price": 4999,
+        "img": "https://via.placeholder.com/200x200?text=Levis+Jeans",
+        "description": "Classic denim jeans."
+      },
+      {
+        "id": 35,
+        "name": "Adidas T-shirt",
+        "price": 1999,
+        "img": "https://via.placeholder.com/200x200?text=Adidas+Tshirt",
+        "description": "Cotton crewneck t-shirt."
+      },
+      {
+        "id": 36,
+        "name": "Zara Dress",
+        "price": 7999,
+        "img": "https://via.placeholder.com/200x200?text=Zara+Dress",
+        "description": "Elegant summer dress."
+      }
+    ],
+    "accessories": [
+      {
+        "id": 37,
+        "name": "Ray-Ban Sunglasses",
+        "price": 12999,
+        "img": "https://via.placeholder.com/200x200?text=RayBan",
+        "description": "Classic aviator sunglasses."
+      },
+      {
+        "id": 38,
+        "name": "Fossil Watch",
+        "price": 15999,
+        "img": "https://via.placeholder.com/200x200?text=Fossil+Watch",
+        "description": "Stylish analog watch."
+      },
+      {
+        "id": 39,
+        "name": "Samsung Galaxy Buds",
+        "price": 14999,
+        "img": "https://via.placeholder.com/200x200?text=Galaxy+Buds",
+        "description": "True wireless earbuds."
+      },
+      {
+        "id": 40,
+        "name": "Anker Power Bank",
+        "price": 2999,
+        "img": "https://via.placeholder.com/200x200?text=Anker+PowerBank",
+        "description": "Portable charger with fast charging."
+      }
+    ]
+  }
+}

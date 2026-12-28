@@ -1,0 +1,20 @@
+.banner{
+    text-align: center;
+    margin: 20px;
+}
+
+.banner img{
+    width: 1000px;
+    height: 500px;
+    /* max-width:90px; */
+    box-shadow: 0px 4px 10px rgb(0,0,0,0.2);
+}
+
+.banner marquee{
+    font-size:20px;
+    color: black;
+    background-color: rgb(241, 240, 240);
+    padding: 20px;
+    margin:8px;
+    /* height: 40px; */
+}

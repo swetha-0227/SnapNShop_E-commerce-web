@@ -1,0 +1,39 @@
+.categories {
+  text-align: center;
+  background: #e9edff;
+  padding: 30px 0;
+  margin: 20px 0;
+}
+
+.categories h2 {
+  color: #1a33ff;
+  margin-bottom: 20px;
+}
+
+.categories .buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+
+}
+
+
+.categories button {
+  background: #3145f7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 14px;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.categories button:hover {
+  background:rgb(245, 153, 32);
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+
+}
